@@ -7,3 +7,5 @@ You can add a task with a title, subject, due date, due time, and notes. The lis
 There is no backend and no account. Tasks are saved in the browser with `localStorage` on that device. The calendar export is a one-time import, not a live sync. If you change the planner later, export and import again.
 
 Built with plain HTML, CSS, and JavaScript. It includes a decorative falling maple leaf effect on a canvas, with a pause button and support for reduced motion.
+
+Access the Study Planner Website here: https://unistudyplanner.netlify.app
